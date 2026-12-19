@@ -12,7 +12,7 @@ Hier liegen die Installer für SHARDFALL, den Shooter, der auch im Browser läuf
 ## Erster Start
 Die Installer sind nicht signiert, deshalb fragt Dein System einmal nach.
 
-- **Mac:** Zieh SHARDFALL in den Ordner Programme und starte es. Nach der Meldung öffnest Du Systemeinstellungen, Datenschutz & Sicherheit, und klickst bei SHARDFALL auf **Dennoch öffnen**.
+- **Mac:** Zieh SHARDFALL in den Ordner Programme und starte es. macOS meldet, dass es die App nicht überprüfen kann. Klick auf **Fertig**, nicht auf „In den Papierkorb legen“. Öffne gleich danach Systemeinstellungen, dann Datenschutz & Sicherheit, scroll nach unten, klick bei SHARDFALL auf **Dennoch öffnen** und bestätige mit Deinem Mac-Passwort.
 - **Windows:** Klick auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
 
 Der Quellcode des Spiels liegt nicht hier.
