@@ -26,3 +26,5 @@ Die Installer sind nicht signiert, deshalb fragt Dein System einmal nach.
 - **Windows:** Klick auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
 
 Der Quellcode des Spiels liegt nicht hier.
+
+[Impressum](https://shardfall.sxlvx.de/impressum) · [Datenschutz](https://shardfall.sxlvx.de/datenschutz) · [Nutzungsbedingungen](https://shardfall.sxlvx.de/agb)
