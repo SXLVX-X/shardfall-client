@@ -1,8 +1,18 @@
-# SHARDFALL Client
+<p align="center"><a href="https://shardfall.sxlvx.de"><img src="bilder/banner.jpg" alt="SHARDFALL" width="100%"></a></p>
 
-Hier liegen die Installer für SHARDFALL, den Shooter, der auch im Browser läuft: https://shardfall.sxlvx.de
+<h1><img src="bilder/icon.png" alt="" width="44" align="top"> SHARDFALL</h1>
 
-**[Neueste Version laden](https://github.com/SXLVX-X/shardfall-client/releases/latest)**
+SHARDFALL ist ein schneller Team-Shooter, den Du kostenlos im Browser oder als Programm für Mac und Windows spielst.
+
+**[Im Browser spielen: shardfall.sxlvx.de](https://shardfall.sxlvx.de)** · **[Client laden](https://github.com/SXLVX-X/shardfall-client/releases/latest)**
+
+| | |
+|---|---|
+| ![CANOPY](bilder/canopy.jpg) | ![SÄGEWERK](bilder/saegewerk.jpg) |
+| ![DUNE YARD](bilder/dune-yard.jpg) | ![STATION](bilder/station.jpg) |
+| ![CANOPY, Treppe](bilder/canopy-treppe.jpg) | ![Lobby](bilder/lobby.jpg) |
+
+## Client laden
 
 | System | Datei |
 |---|---|
